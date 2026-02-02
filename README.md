@@ -55,14 +55,14 @@ Tech: Multimodal LLMs • Medical AI reasoning • JSON pipelines
 
 ## 🏢 Experience
 
-**Cyber Security Engineer — Suviksan Technologies Pvt. Ltd.**
+**Cyber Security Engineer — Suviksan Technologies Pvt. Ltd. (June 2025 - present )**
 
 - Leading GDPR & privacy impact assessments (PBDA/DPIA) across AI systems
 - Designing AI-driven risk detection and compliance automation
 - Building Agentic AI & Generative AI security workflows
 - Implementing AI decision systems for data protection across pipelines
 
-**Python Developer & Data Science Intern — VDT Integrity Solutions**
+**Python Developer & Data Science Intern — VDT Integrity Solutions (Feb 2025 - June 2025)**
 
 - Optimized large-scale Python pipelines (10M+ records)
 - Reduced runtime by 50% through performance tuning
