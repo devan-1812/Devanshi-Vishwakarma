@@ -1,7 +1,4 @@
 # Devanshi-Vishwakarma
-Introduction
-# 👋 Hi, I'm Devanshi Vishwakarma
-
 🚀 Cyber Engineer | AI & Machine Learning Professional  
 🔐 Privacy, Compliance & AI-driven Security Systems  
 📍 Noida, India
