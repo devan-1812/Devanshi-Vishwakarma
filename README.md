@@ -7,17 +7,6 @@ I build AI-powered systems that combine security, privacy compliance, multimodal
 
 ---
 
-## 💼 Current Role
-
-**Cyber Security Engineer — Suviksan Technologies Pvt. Ltd.**
-
-- Leading GDPR & privacy impact assessments (PBDA/DPIA) across AI systems
-- Designing AI-driven risk detection and compliance automation
-- Building Agentic AI & Generative AI security workflows
-- Implementing AI decision systems for data protection across pipelines
-
----
-
 ## 🧠 Technical Skills
 
 **Languages & Databases**  
@@ -64,7 +53,14 @@ Tech: Multimodal LLMs • Medical AI reasoning • JSON pipelines
 
 ---
 
-## 🏢 Previous Experience
+## 🏢 Experience
+
+**Cyber Security Engineer — Suviksan Technologies Pvt. Ltd.**
+
+- Leading GDPR & privacy impact assessments (PBDA/DPIA) across AI systems
+- Designing AI-driven risk detection and compliance automation
+- Building Agentic AI & Generative AI security workflows
+- Implementing AI decision systems for data protection across pipelines
 
 **Python Developer & Data Science Intern — VDT Integrity Solutions**
 
